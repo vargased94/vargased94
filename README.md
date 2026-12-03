@@ -1,18 +1,19 @@
 # Eduardo Vargas
 
-Senior Full Stack Developer en Zapopan, México. Construyo y opero sistemas de negocio de punta a punta con TypeScript, Next.js, Node.js y PostgreSQL; el más reciente es el ERP con el que se opera la flota de 240 unidades del BRT de Guadalajara.
+Senior Full Stack Developer based in Zapopan, Mexico. I build and run business systems end to end with TypeScript, Next.js, Node.js and PostgreSQL; the most recent one is the ERP that runs the 240-bus fleet of Guadalajara's BRT.
 
-## En qué trabajo
+## What I'm working on
 
-- **ERP de Peribús Metropolitano** (privado, feb 2024 – presente). Soy el único desarrollador del sistema que sustituyó el control en Excel de la concesionaria de Mi Macro Periférico: 40 usuarios, más de 2,500 folios de mantenimiento al mes y un servidor MCP con 56 herramientas para que dirección consulte la operación con asistentes de IA. Next.js, TypeScript, PostgreSQL (Supabase) y Drizzle ORM.
-- **[ChopTap](https://github.com/vargased94/choptap)** (código abierto, MIT). App nativa de macOS en Swift y SwiftUI que graba el audio del sistema, lo corta en chops y los exporta como WAV con arrastrar y soltar. Empieza por aquí si quieres leer código mío.
+- **Peribús Metropolitano ERP** (private, Feb 2024 – present). I'm the sole developer of the system that replaced the Excel-based operations of the Mi Macro Periférico concessionaire: 40 users, more than 2,500 maintenance work orders a month, and an MCP server with 56 tools so management can query operations through AI assistants. Next.js, TypeScript, PostgreSQL (Supabase) and Drizzle ORM.
+- **[Pocket Lo-Fi](https://github.com/vargased94/pocket-lofi)** (open source, MIT, public beta). An offline pixel-art sampler and groovebox for handheld Linux consoles (Anbernic RG35XX Pro · muOS): chop samples, sequence beats, add lo-fi FX and mix, all with physical buttons. C++20 and SDL2, with a real-time-safe audio engine and a frame-accurate sequencer. Tested on desktop; validation on the console is in progress.
+- **[ChopTap](https://github.com/vargased94/choptap)** (open source, MIT). A native macOS app in Swift and SwiftUI that records system audio, slices it into chops and exports them as WAV with drag and drop. Start here if you want to read my code.
 
-## Qué vas a encontrar aquí y qué no
+## What you'll find here (and what you won't)
 
-La mayor parte de mi trabajo profesional vive en repositorios privados de las empresas para las que he trabajado (transporte público, fintech y aviación), así que no aparece en este perfil. Los repositorios públicos son proyectos personales y prácticas; solo ChopTap tiene mantenimiento activo.
+Most of my professional work lives in private repositories of the companies I've worked for (public transportation, fintech and aviation), so it doesn't show up on this profile. The public repositories are personal projects and practice; only Pocket Lo-Fi and ChopTap are actively maintained.
 
-## Contacto
+## Contact
 
-**Escríbeme por [LinkedIn](https://www.linkedin.com/in/vargased94)** para propuestas de trabajo o colaboración.
+**Reach out on [LinkedIn](https://www.linkedin.com/in/vargased94)** for job offers or collaborations.
 
-<!-- Responsable: Eduardo Vargas. Última revisión: 2026-11-19. Revisar cuando: cambie de puesto, publique un proyecto nuevo o haga público un repositorio. -->
+<!-- Owner: Eduardo Vargas. Last reviewed: 2026-12-03. Review when: changing jobs, publishing a new project or making a repository public. -->
